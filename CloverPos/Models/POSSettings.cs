@@ -29,7 +29,7 @@ namespace CloverPos.Models
                     {
                         cmd.Connection = con;
                         cmd.Parameters.Add(sparams[0]);
-                        cmd.CommandText = "usp_ts_GetStorePosSetting";
+                        cmd.CommandText = "usp_ts_GetStorePosSettingTest";
                         cmd.CommandType = CommandType.StoredProcedure;
                         using (SqlDataAdapter da = new SqlDataAdapter())
                         {

@@ -395,7 +395,7 @@ namespace CloverPos
                         IRestResponse response1 = client1.Execute(request1);
                         string content2 = response1.Content;
 
-                         //   File.AppendAllText($"{storeid}_items.json", content2); //comment later 
+                       //     File.AppendAllText($"{storeid}_items.json", content2); //comment later 
                         if (response1.StatusCode.ToString().ToUpper() != "OK")
                         {
                             if (!exception.Contains(storeid.ToString()))
@@ -1042,7 +1042,7 @@ namespace CloverPos
             else
             {
                 try
-                {
+               {
                     ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
                     string Url = "https://api.syncgo.in/api/webhook/pos-config/access-token";
                     RestClient client = new RestClient(Url);
