@@ -1,0 +1,76 @@
+# ---------------------------------------------
+# .gitignore for CloverPos (.NET Framework)
+# ---------------------------------------------
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Dd]ebugPublic/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache / options / user-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet packages (restored from packages.config / project file)
+packages/
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# ReSharper / Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+
+# Build results / intermediate
+*.pdb
+*.cache
+*.dll
+*.exe
+*.tmp
+*.tmp_proj
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+
+# Test / coverage
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.bak
+*.swp
+
+# ---------------------------------------------
+# Project-specific: runtime data dumps written
+# by the app (e.g. 13304_items.json, *tax_rates.json,
+# *categories.json, Clover_POS.zip) — these are
+# generated output, not source.
+# ---------------------------------------------
+*_items.json
+*categories.json
+*tax_rates.json
+Clover_POS.zip
