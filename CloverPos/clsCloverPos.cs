@@ -103,7 +103,7 @@ namespace CloverPos
                 IRestResponse response = client.Execute(request);
                 string content = response.Content;
                 dynamic responseData = JsonConvert.DeserializeObject(response.Content);
-                accesstoken = responseData["access_token"].Value;
+                //accesstoken = responseData["access_token"].Value;
                 if (response.StatusCode.ToString() == "OK")
                 {
                     accesstoken = responseData.access_token;

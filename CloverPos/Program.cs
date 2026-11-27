@@ -18,7 +18,7 @@ namespace CloverPos
                     try
                     {
 
-                        //if (current.StoreSettings.StoreId == 13068 )
+                        //if (current.StoreSettings.StoreId == 11868 )
                         //{
                         //    Console.WriteLine("Fetching_storeid " + current.StoreSettings.StoreId);
                         //}
