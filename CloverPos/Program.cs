@@ -18,14 +18,14 @@ namespace CloverPos
                     try
                     {
 
-                    //    if ( current.StoreSettings.StoreId == 11868 ) 
-                    //    {
-                    //        Console.WriteLine("Fetching_storeid " + current.StoreSettings.StoreId);
-                    //    }
-                    //    else
-                    //    {
-                    //        continue;
-                    //    }
+                        //if (current.StoreSettings.StoreId == 13068 )
+                        //{
+                        //    Console.WriteLine("Fetching_storeid " + current.StoreSettings.StoreId);
+                        //}
+                        //else
+                        //{
+                        //    continue;
+                        //}
 
                         if (current.StoreSettings.POSSettings != null && current.StoreSettings.POSSettings.categories != null)
                         {
